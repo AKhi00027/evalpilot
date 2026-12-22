@@ -1,0 +1,12 @@
+{
+  "EN": {
+    "delivery": ["when will my parcel arrive", "delivery date please", "track order status", "where is the courier", "my shipment is late"],
+    "return": ["return this item", "refund please", "send the item back", "refund for a broken item", "I want to return my purchase"],
+    "human": ["connect me to a human", "speak to an agent", "transfer to a person", "talk to a manager", "need human support"]
+  },
+  "HI-EN": {
+    "delivery": ["mera parcel kab aayega", "delivery kab hogi", "order kahan hai", "mera courier late hai", "parcel ka status batao"],
+    "return": ["paise wapas chahiye", "item wapas karna hai", "refund kab milega", "paisa lautao", "samaan wapas lena hai"],
+    "human": ["insaan se baat karao", "kisi agent se connect karo", "manager ko bulao", "support wale se baat karni hai", "mujhe insaan chahiye"]
+  }
+}

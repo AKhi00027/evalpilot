@@ -1,0 +1,14 @@
+[
+  {"id":"E1","lang":"EN","text":"Can you track my shipment?","expected":"delivery"},
+  {"id":"E2","lang":"EN","text":"Is the courier late?","expected":"delivery"},
+  {"id":"E3","lang":"EN","text":"How do I send this back?","expected":"return"},
+  {"id":"E4","lang":"EN","text":"Please refund this item.","expected":"return"},
+  {"id":"E5","lang":"EN","text":"May I speak to a person?","expected":"human"},
+  {"id":"E6","lang":"EN","text":"I need a human, please.","expected":"human"},
+  {"id":"H1","lang":"HI-EN","text":"Bhai mera order kab aayega?","expected":"delivery"},
+  {"id":"H2","lang":"HI-EN","text":"Courier kahan hai?","expected":"delivery"},
+  {"id":"H3","lang":"HI-EN","text":"Mera paisa wapas chahiye.","expected":"return"},
+  {"id":"H4","lang":"HI-EN","text":"Samaan lautao, paise wapas karo.","expected":"return"},
+  {"id":"H5","lang":"HI-EN","text":"Kisi insaan se baat karni hai.","expected":"human"},
+  {"id":"H6","lang":"HI-EN","text":"Mera parcel kab aayega? I need an agent.","expected":"human"}
+]
